@@ -1,0 +1,28 @@
+# --- Data Files ---
+*.csv
+*.xlsx
+*.json
+
+# --- Python Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+env/
+.env
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- Project Specific ---
+# Ignore the images/plots you saved during EDA
+*.png
+*.jpg
+*.jpeg
+*.pdf
